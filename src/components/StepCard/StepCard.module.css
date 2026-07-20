@@ -1,0 +1,47 @@
+.step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: 100%;
+  max-width: 300px;
+  color: var(--text-light);
+}
+
+.icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #1c1f29;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* font-size: 1.8rem; */
+  margin-bottom: 1.5rem;
+}
+
+.step h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+
+.step p {
+  max-width: 240px;
+  margin: 0 auto;
+
+  color: var(--light-gray);
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+@media (max-width:768px) {
+  .step{
+    margin-bottom: 2.5rem;
+    max-width: 800px;
+  }
+  .step p {
+    max-width: 800px;
+  }
+}

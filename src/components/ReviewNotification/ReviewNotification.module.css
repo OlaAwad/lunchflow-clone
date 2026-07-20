@@ -1,0 +1,106 @@
+.reviewContainer {
+  position: fixed;
+  bottom: 24px;
+  left: 24px;
+  z-index: 9999;
+  display: flex;
+  max-width: 420px;
+  background-color: var(--text-light);
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+  border: 1px solid #f0f0f0;
+  overflow: hidden;
+  opacity: 0;
+  transform: translateY(16px);
+  pointer-events: none;
+  transition:
+    opacity 300ms cubic-bezier(0.4, 0, 0.2, 1),
+    transform 300ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.reviewContainer.visible {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.closeBtn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border: none;
+  border-radius: 50%;
+  background-color: #f1f5f9;
+  color: #94a3b8;
+  cursor: pointer;
+  transition:
+    background-color 150ms ease,
+    color 150ms ease;
+}
+
+.closeBtn:hover {
+  background-color: #e2e8f0;
+  color: #475569;
+}
+.closeIcon {
+  width: 14px;
+  height: 14px;
+  stroke: currentColor;
+  stroke-width: 2;
+}
+
+.avatarWrapper {
+  width: 110px;
+  min-width: 110px;
+  background-color: #f8fafc;
+  flex-shrink: 0;
+}
+
+.avatarImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+  
+  .contentBody {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 16px 28px 16px 16px;
+  flex: 1;
+}
+
+.rating {
+  display: flex;
+  gap: 2px;
+  margin-bottom: 8px;
+}
+
+.star {
+  font-size: 1.4rem;
+  color: rgba(255, 255, 255, 0.1);
+}
+
+.star.filled {
+  color: #ffb000;
+}
+
+.reviewText{
+    margin: 0 0 8px 0;
+  font-size: 13px;
+  line-height: 1.45;
+  color: #475569;
+  font-weight: 400;
+}
+
+.name {
+  font-size: 11px;
+  color: #94a3b8;
+  font-weight: 500;
+}

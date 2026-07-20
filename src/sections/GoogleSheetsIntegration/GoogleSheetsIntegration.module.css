@@ -1,0 +1,39 @@
+.googleSheets {
+  padding: 100px 0;
+  color: var(--text-light);
+  margin-top: 7rem;
+}
+
+.videoWrapper {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.videoCard {
+  position: relative;
+  overflow: hidden;
+  border-radius: 24px;
+}
+
+.videoCard img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.description {
+  max-width: 900px;
+  margin: 1.5rem auto;
+  color: var(--light-gray);
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+@media (max-width:768px) {
+  .googleSheets{
+    margin-bottom: 0;
+  }
+  iframe{
+    height: 300px;
+  }
+}

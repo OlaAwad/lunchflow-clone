@@ -1,0 +1,112 @@
+.feedbackSection {
+  padding: 100px 0;
+  margin-top: 5rem;
+  width: 60%;
+  position: relative;
+  display: block;
+  margin: auto;
+}
+
+.sectionHeader {
+  max-width: 900px;
+  margin: 0 auto 3.5rem auto;
+  text-align: left;
+  padding: 0 20px;
+}
+
+.title {
+  color: var(--text-light);
+  font-size: 2.75rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin: auto;
+  text-align: center;
+}
+
+.marqueeWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+  position: relative;
+  padding: 20px 0;
+}
+
+/* ==========================================================
+   The Dynamic CSS Grid Trick for Smooth Auto-Height Changes
+   ========================================================== */
+.marqueeRow {
+  display: grid;
+  grid-template-rows: 383px; /* Default collapsed height */
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  transition: grid-template-rows 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+/* When expanded, set the grid row to fully adjust to the track height */
+.marqueeRow.rowExpanded {
+  grid-template-rows: 1fr;
+}
+
+/* Required wrapper to let the grid measure height smoothly */
+.rowInner {
+  min-height: 0;
+  display: flex;
+  width: 100%;
+}
+
+.track {
+  display: flex;
+  gap: 24px;
+  width: max-content;
+  align-items: stretch; /* All cards expand together equally */
+  padding-bottom: 10px; /* Safe spacing zone for shadows/borders */
+}
+
+.track:hover {
+  animation-play-state: paused !important;
+}
+
+/* Animations */
+.moveLeft .track {
+  animation: scrollLeftRow 38s linear infinite;
+}
+
+.moveRight .track {
+  animation: scrollRightRow 38s linear infinite;
+}
+
+@keyframes scrollLeftRow {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes scrollRightRow {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+@media (max-width: 1024px) {
+  .feedbackSection{
+    width: 90%;
+  }
+  .title {
+    font-size: 2.25rem;
+  }
+  .moveLeft .track,
+  .moveRight .track {
+    animation-duration: 28s;
+  }
+
+}
+
+
+

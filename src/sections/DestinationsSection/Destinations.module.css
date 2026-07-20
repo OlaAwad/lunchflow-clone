@@ -1,0 +1,155 @@
+.destinations {
+  width: 100%;
+  padding: 70px 0;
+  color: var(--text-light);
+}
+.content {
+  display: grid;
+  grid-template-columns: 48% 50%;
+  align-items: center;
+  column-gap: 1rem;
+}
+
+.right {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.right img {
+  display: block;
+  border-radius: 28px;
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+}
+.header {
+  margin-bottom: 2.5rem;
+}
+
+.header h2 {
+  font-size: 1.7rem;
+
+  font-weight: 600;
+
+  margin-bottom: 0.7rem;
+
+  line-height: 1.1;
+}
+
+.header p {
+  font-size: 1.2rem;
+
+  color: var(--light-gray);
+}
+.tools {
+  display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+
+  gap: 1rem;
+
+  margin-bottom: 2rem;
+}
+.tool {
+  display: flex;
+
+  align-items: center;
+
+  gap: 0.8rem;
+
+  padding: 12px 20px;
+
+  background: #121621;
+
+  border: 1px solid rgb(24, 30, 45);
+
+  border-radius: 15px;
+
+  transition: 0.25s;
+  font-size: 0.9em;
+  font-weight: 400;
+}
+
+.tool:hover {
+  border-color: var(--light-gray);
+}
+.tool span:first-child {
+  width: 25px;
+
+  height: 25px;
+
+  border-radius: 12px;
+
+  background: #2e3a4d;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  flex-shrink: 0;
+}
+.integrationsBtn {
+  font-weight: 600;
+  color: var(--text-light);
+
+  padding: 12px 25px;
+  border-radius: 5px;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+  background-color: var(--gray-btn);
+  color: var(--text-light);
+  width: max-content;
+}
+.integrationsBtn:hover {
+  background-color: var(--bg-normal);
+}
+@media (max-width: 768px) {
+  .destinations {
+    padding: 40px 0;
+  }
+
+  .content {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .left,
+  .right {
+    width: 100%;
+  }
+
+  .header {
+    margin-bottom: 1.5rem;
+  }
+
+  .header h2 {
+    font-size: 1.8rem;
+  }
+
+  .header p {
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+
+  .tools {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .tool {
+    padding: 10px 14px;
+    font-size: 0.85rem;
+  }
+
+  .integrationsBtn {
+    width: 100%;
+    max-width: 180px;
+  }
+}

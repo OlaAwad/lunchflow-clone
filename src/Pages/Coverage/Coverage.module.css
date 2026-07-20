@@ -1,0 +1,249 @@
+.coverageWrapper{
+    color: var(--text-light);
+}
+.heroSection {
+  text-align: center;
+  max-width: 800px;
+  margin: 6rem auto 3rem auto; 
+  padding: 0 1rem;
+}
+.title {
+  font-size: 3.5rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  margin-bottom: 1.5rem;
+}
+.description {
+  font-size: 1.125rem;
+  line-height: 1.75;
+  color: var(--text-gray);
+  font-weight: 400;
+}
+.providersContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75rem;
+  max-width: 860px;
+  margin: 0 auto 3.5rem auto;
+  padding: 0 1rem;
+}
+.providersCard {
+  background-color: rgba(30, 41, 59, 0.2);
+  border: 1px solid var(--card-border);
+  border-radius: 12px;
+  width: calc(20% - 1rem);
+  min-width: 150px;
+  padding: 0 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 64px;
+  cursor: pointer;
+}
+
+.provoderLogoImg {
+  max-width: 100%;
+  max-height: 28px;
+  object-fit: contain;
+  opacity: 0.85;
+  transition: opacity 0.2s ease;
+}
+.providersCard:hover .provoderLogoImg {
+  opacity: 1;
+}
+
+.providerText {
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+.searchWrapper {
+  width: 100%;
+  max-width: 750px;
+  margin: 0 auto 4rem auto;
+  padding: 0 1rem;
+}
+.searchContainer {
+  display: flex;
+  align-items: center;
+  background-color: rgba(15, 23, 42, 0.4);
+  border: 1.5px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  padding: 0.85rem 1.25rem;
+  gap: 1rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.searchContainer svg {
+  color: #4b5563; 
+  font-size: 1rem;
+}
+
+.searchContainer:focus-within {
+  border-color: rgba(255, 255, 255, 0.3);
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.1);
+}
+.searchInput {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--text-light);
+  width: 100%;
+  font-size: 1rem;
+  font-weight: 400;
+}
+.searchInput::placeholder {
+  color: #4b5563;
+}
+.resultsWrapper {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1.5rem 6rem 1.5rem;
+  min-height: 200px;
+}
+.emptyState {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #374151; 
+  padding: 3rem 0;
+}
+
+.largeSearchIconWrapper {
+  margin-bottom: 1.25rem;
+  opacity: 0.4;
+}
+.emptyStateText {
+  color: #4b5563;
+  font-size: 1rem;
+  font-weight: 500;
+}
+.resultsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 1.25rem;
+  width: 100%;
+}
+.institutionCard {
+  background-color: #080c16; 
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  border-radius: 16px;
+  padding: 2.25rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: transform 0.2s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.institutionCard:hover {
+  transform: translateY(-4px);
+  border-color: rgba(255, 255, 255, 0.12);
+  box-shadow: 0 12px 24px -10px rgba(0, 0, 0, 0.6);
+}
+.logoWrapper {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.04);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+  overflow: hidden;
+}
+.insLogo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  padding: 10px; 
+  background-color: var(--text-light); 
+}
+.logoWrapper svg {
+  color: #4b5563;
+  width: 24px;
+  height: 24px;
+}
+
+.insName {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-light);
+  margin-bottom: 0.5rem;
+  line-height: 1.4;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.insProvider {
+  font-size: 0.75rem;
+  color: #4b5563; 
+  margin-bottom: 1rem;
+  font-weight: 500;
+}
+.flagsContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  margin-top: auto;
+}
+
+.flagBadge {
+  font-size: 1.1rem;
+}
+
+.noResultsText {
+  grid-column: 1 / -1;
+  text-align: center;
+  color: var(--text-gray);
+  padding: 3rem 0;
+  font-size: 1.1rem;
+}
+
+.noResultsContainer {
+  grid-column: 1 / -1; /* لجعل المساحة تأخذ العرض بالكامل */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;  
+  text-align: center;
+}
+
+.noResultsText {
+  color: #6b7280; 
+  font-size: 0.9rem;
+  font-weight: 400;
+  margin: 0;
+  letter-spacing: -0.01em;
+  padding: 1rem;
+}
+
+.contactLink {
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-decoration: none; 
+  border: none;
+  display: inline-flex;
+  align-items: center;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.contactLink:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .providersCard {
+    width: calc(33.33% - 1rem);
+  }
+}
+
+@media (max-width: 480px) {
+  .providersCard {
+    width: calc(50% - 1rem); 
+  }
+}
